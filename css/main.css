@@ -5,16 +5,17 @@ html {
 
 .anchor-centered {
   scroll-snap-align: center;
-  scroll-margin-top: 2rem;
+  scroll-margin-top: 3rem;
 }
 
 .container {
   max-width: 960px;
 }
 
-.monoton-regular {
-  font-family: "Monoton", sans-serif;
-  font-weight: 400;
+.header-font {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
   font-style: normal;
   color: #EBEBD8;
 }
@@ -101,11 +102,20 @@ body {
   -webkit-box-flex: 1;
   flex: 1;
 }
+
+.display-2 {
+  font-size: 4rem;
+  line-height: 1.15;
+}
+
 @media (min-width: 768px) {
   .flex-md-equal > * {
     -ms-flex: 1;
     -webkit-box-flex: 1;
     flex: 1;
+  }
+  .display-2 {
+    font-size: 5rem;
   }
 }
 
