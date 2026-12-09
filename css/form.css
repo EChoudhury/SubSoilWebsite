@@ -1,0 +1,55 @@
+.contact-card {
+  color: #ebd8d8;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(235, 216, 216, 0.25);
+}
+
+.contact-subtitle {
+  color: rgba(235, 216, 216, 0.85);
+}
+
+.contact-card .form-control {
+  background-color: #ebd8d8;
+  color: #263310;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+}
+
+.contact-card .form-control::placeholder {
+  color: rgba(38, 51, 16, 0.55);
+}
+
+.contact-card .form-control:focus {
+  background-color: #f5ebeb;
+  color: #263310;
+  border-color: #ebd8d8;
+  box-shadow: 0 0 0 0.25rem rgba(235, 216, 216, 0.25);
+}
+
+.contact-card .invalid-feedback {
+  color: #ffd6d6;
+}
+
+.btn-earthy {
+  background-color: #ebd8d8;
+  color: #3e531b;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-earthy:hover,
+.btn-earthy:focus {
+  background-color: #f5e6e6;
+  color: #2c3b13;
+  transform: translateY(-1px);
+}
+
+.form-backdrop {
+  background-image: url("../img/chestnuts.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
