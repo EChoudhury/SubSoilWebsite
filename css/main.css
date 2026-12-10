@@ -8,6 +8,12 @@ html {
   scroll-margin-top: 3rem;
 }
 
+ul.no-bullets {
+  list-style-type: none; /* Remove bullets */
+  padding: 0; /* Remove padding */
+  margin: 0; /* Remove margins */
+}
+
 .container {
   max-width: 960px;
 }
@@ -24,6 +30,13 @@ html {
   font-family: "Cormorant Garamond", serif;
   font-optical-sizing: auto;
   font-weight: 500;
+  font-style: normal;
+}
+
+.cormorant-garamond-font-bold {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
   font-style: normal;
 }
 
